@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOTEL OKURA</title>
+  <link rel="icon" href="images/okura.png" type="image/png">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="loader.css">
+  <link rel="stylesheet" href="body.css">
+  <link rel="stylesheet" href="sections.css">
+  <link rel="stylesheet" href="dining.css">
+  <link rel="stylesheet" href="amenities.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="animation.css">
+  <link rel="stylesheet" href="modal.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <img src="images/okura.png" alt="Okura Logo">
+  </div>
+
+  <!-- Top Header -->
+  <header class="py-2">
+    <div class="container-fluid">
+      <div class="row align-items-center">
+        
+        <!-- Left: Menu Button -->
+        <div class="col-4 d-flex">
+          <button class="btn-link-like d-flex align-items-center">
+            <img src="icons/menu-icon.svg" class="header-icon mr-2" alt="Menu">
+            <span class="btn-text">Menu</span>
+          </button>
+        </div>
+
+        <!-- Center: Logo -->
+        <div class="col-4 text-center header-logo">
+          <img src="images/okura.png" alt="Okura Logo">
+        </div>
+
+        <!-- Right: Booking Button -->
+        <div class="col-4 d-flex justify-content-end">
+          <button 
+            class="btn-link-like d-flex align-items-center" 
+            data-toggle="modal" 
+            data-target="#bookingModal">
+            <span class="btn-text mr-2">Book now</span>
+            <img src="icons/book-icon.svg" class="header-icon" alt="Booking">
+          </button>
+        </div>  
+
+      </div>
+    </div>
+  </header>
+  
+<!-- Navigation Bar (below header) -->
+<nav class="navbar-custom">
+  <div class="container-fluid">
+    <ul class="nav justify-content-center w-100">
+      <li class="nav-item"><a href="#" class="nav-link">HOMES</a></li>
+      <li class="nav-item"><a href="#rooms" class="nav-link">ROOMS</a></li>
+      <li class="nav-item"><a href="#dining" class="nav-link">DINING</a></li>
+      <li class="nav-item"><a href="#amenities" class="nav-link">AMENITIES</a></li>
+      <li class="nav-item"><a href="#contacts" class="nav-link">CONTACT</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Video Background -->
+<section class="video-section">
+  <!-- Fixed the playsinline attribute - removed invalid values -->
+  <video autoplay muted loop playsinline class="video-hero">
+    <source src="videos/okura.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Quote Overlay -->
+  <div class="quote-overlay text-center">
+    <p>Welcome to</p>
+    <h2>Okura Hotel</h2>
+    <p>Luxury redefined at Newport World Resorts</p>
+  </div>
+</section>
+
+<!-- ROOMS  -->
+<section id="rooms" class="rooms-title text-center py-5">
+  <h2>
+    <span class="roman-number">I</span> 
+    <span class="rooms-text">ROOMS</span>
+  </h2>
+</section>
+
+<div class="rooms-description text-center">
+  Explore our elegantly designed rooms, each crafted to provide the ultimate comfort and luxury experience.
+</div>
+
+<div class="three-containers text-center mt-4">
+  <div class="container" id="box1">
+    <img src="images/room-1.jpg" alt="Room 1">
+    <div class="overlay">
+      <div class="overlay-content">
+        <h3>Deluxe Room</h3>
+        <div class="overlay-line"></div>
+        <p>An incredible retreat enhanced with ultimate comfort and elegant furnishings, the thoughtfully-designed Deluxe Room delights with a calm space for relaxation.</p>
+      </div>
+      <!-- Removed div inside button -->
+      <button class="overlay-icon-btn">
+        <img src="icons/arrow-right-icon.svg" alt="arrow">
+      </button>
+    </div>
+  </div>
+
+  <div class="container active" id="box2">
+    <img src="images/room-2.jpg" alt="Room 2">
+    <div class="overlay">
+      <div class="overlay-content">
+        <h3>Premier Corner Room</h3>
+        <div class="overlay-line"></div>
+        <p>Bask in the subtle elegance of the Premier Corner Room tucked away in the private corners of Hotel Okura Manila.</p>
+      </div>
+      <!-- Removed div inside button -->
+      <button class="overlay-icon-btn">
+        <img src="icons/arrow-right-icon.svg" alt="arrow">
+      </button>
+    </div>
+  </div>
+
+  <div class="container" id="box3">
+    <img src="images/room-3.jpg" alt="Room 3">
+    <div class="overlay">
+      <div class="overlay-content">
+        <h3>Hinoki-yu Room</h3>
+        <div class="overlay-line"></div>
+        <p>Enjoy the feeling of entering a Japanese hot spring in your own room. Each Hinoki-yu Room has its own hinoki wooden bathtub, from Nagiso Town in the Japanese Central Alps region of Nagano.</p>
+      </div>
+      <!-- Removed div inside button -->
+      <button class="overlay-icon-btn">
+        <img src="icons/arrow-right-icon.svg" alt="arrow">
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Deluxe Room Modal -->
+<div class="modal fade" id="deluxeRoomModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content no-radius no-shadow">
+      
+      <!-- Image -->
+      <img src="images/room-1.jpg" alt="Deluxe Room" class="modal-room-img">
+
+      <div class="modal-body">
+        <h3>Deluxe Room</h3>
+        <p>
+          An incredible retreat enhanced with ultimate comfort and elegant furnishings, 
+          the thoughtfully-designed Deluxe Room delights with a calm space for relaxation.
+        </p>
+        <h4 class="text-gold">Featured Amenities</h4>
+        <ul class="amenities-list">
+          <li>King or Twin bed option</li>
+          <li>Luxury bathrobes and slippers</li>
+          <li>Separate rainfall shower</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- DINING -->
+<section id="dining" class="rooms-title text-center py-5">
+  <h2>
+    <span class="roman-number">II</span>
+    <span class="rooms-text">DINING</span>
+  </h2>
+</section>
+
+<!-- Image Container -->
+<div class="image-container">
+  <!-- Fixed img tag - removed trailing slash -->
+  <img src="images/restaurant.jpg" alt="Dining Room">
+
+  <!-- Outer square border -->
+  <div class="outer-box">
+    <!-- Inner square blurred box -->
+    <div class="center-box" id="centerBox">
+      <h2>Check out the Okura Dining experience</h2>
+      <p class="click-text">The Dining Experience</p>
+      <p class="explanation">Experience fine dining at Okura Hotel with exquisite cuisines and
+        a luxurious atmosphere. Indulge in seasonal dishes crafted by our
+        master chefs to delight your senses.</p>
+    </div>
+  </div>
+</div>
+
+<!-- AMENITIES -->
+<section id="amenities" class="rooms-title text-center py-5">
+  <h2>
+    <span class="roman-number">III</span>
+    <span class="rooms-text">AMENITIES</span>
+  </h2>
+</section>
+<div class="slider-container">
+  <div class="slider-track">
+
+    <div class="slide">
+      <img src="images/amenities-1.jpg" alt="Swimming Pool">
+      <div class="description">
+        <h2>Swimming Pool</h2>
+        <p>Dive into ultimate relaxation at Okura's stunning swimming pools. Surrounded by lush greenery and elegant Japanese-inspired design, our pools provide the perfect escape for guests of all ages. Enjoy a refreshing morning swim, unwind with a leisurely afternoon float, or take an evening dip under ambient lighting. Comfortable loungers, pristine waters, and attentive service ensure every visit is both refreshing and memorable. Whether you're looking to relax solo, spend quality time with family, or enjoy a romantic evening, the swimming pool area offers a luxurious and serene environment that rejuvenates both body and mind.</p>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="images/amenities-2.jpg" alt="Fitness Studio">
+      <div class="description">
+        <h2>Fitness Studio</h2>
+        <p>Stay active and energized at Okura Hotel's state-of-the-art Fitness Studio. Designed for casual workouts and serious training alike, the studio features modern cardio machines, free weights, functional training areas, and personalized workout zones. The sleek and serene ambiance encourages focus and motivation while allowing guests to enjoy stunning views. Whether it's a quick morning session, an extended strength-training routine, or guided exercises, the Fitness Studio offers a premium environment to refresh your body and elevate your energy. Guests can maintain their routines seamlessly while being pampered with professional service and an inspiring, clean, and modern workout space.</p>
+      </div>
+    </div>
+
+    <div class="slide">
+      <img src="images/amenities-3.jpg" alt="Health Club">
+      <div class="description">
+        <h2>Health Club</h2>
+        <p>Experience the ultimate in relaxation and rejuvenation at Okura Hotel's Health Club. The club features a plunge pool, steam room, sauna, and quiet meditation zones, offering a complete wellness escape. Guests can unwind after a busy day, cool down post-workout, or simply enjoy a moment of calm in an elegant, Japanese-inspired environment. Attentive staff ensure that each visit is comfortable, safe, and restorative. Whether you're indulging in a soothing steam session, a revitalizing plunge, or mindful relaxation, the Health Club provides a luxurious wellness experience that restores the body, refreshes the mind, and revitalizes the spirit.</p>
+      </div>
+    </div>
+  
+    <div class="follow-arrow follow-arrow-left">
+      <img src="icons/arrow-left-icon.svg" alt="Previous">
+    </div>
+
+    <div class="follow-arrow follow-arrow-right">
+      <img src="icons/arrow-right-icon.svg" alt="Next">
+    </div>
+
+  </div>
+</div>
+
+  
+  <section class="contact-section">
+    <div class="contact-wrapper">
+
+        <section id="contacts" class="rooms-title text-center py-5">
+    <h2>
+      <span class="roman-number">IV</span>
+      <span class="rooms-text">CONTACT</span>
+    </h2>
+  </section>
+
+      <div class="row">
+        
+        <!-- Left Column -->
+        <div class="col-md-5 mb-4 contact-us">
+          <h2>Contact Us</h2>
+          <p>
+            We'd love to hear from you! Whether you have a question about 
+            reservations, events, or anything else, our team is ready to 
+            answer all your questions.
+          </p>
+        </div>
+
+        <!-- Right Column (Form) -->
+        <div class="col-md-7">
+          <form>
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" class="form-control" id="name" placeholder="Enter Your Name" required>
+            </div>
+            <div class="form-row">
+              <div class="form-group col-md-6">
+                <label for="email">Email *</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter Your Email" required>
+              </div>
+              <div class="form-group col-md-6">
+                <label for="phone">Phone</label>
+                <input type="text" class="form-control" id="phone" placeholder="Enter Phone Number">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="services">Needed Services *</label>
+              <select class="form-control" id="services" required>
+                <option value="">Please choose</option>
+                <option>Reservation</option>
+                <option>Event Booking</option>
+                <option>Customer Support</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Type Your Message"></textarea>
+            </div>
+            <button type="submit" class="btn submit-btn">Submit</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <h3>About Us</h3>
+      <p>
+        We bring you the best products with quality and value. 
+        Follow us on our journey and stay connected.
+      </p>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h3>Service</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Q & A</a></li>
+        <li><a href="#">Help</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Booking Modal -->
+<div class="modal fade" id="bookingModal" tabindex="-1" role="dialog" aria-labelledby="bookingModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg" role="document">
+    <div class="modal-content">
+
+      <!-- Header -->
+      <div class="modal-header">
+        <h5 class="modal-title" id="bookingModalLabel">Book a Room</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <!-- Body -->
+      <div class="modal-body">
+        <form>
+          <div class="form-row">
+            <div class="form-group col-md-6">
+              <label for="checkin">Check-In</label>
+              <input type="date" class="form-control" id="checkin" required>
+            </div>
+            <div class="form-group col-md-6">
+              <label for="checkout">Check-Out</label>
+              <input type="date" class="form-control" id="checkout" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="guests">Guests</label>
+            <select id="guests" class="form-control" required>
+              <option value="">Select number of guests</option>
+              <option>1 Adult</option>
+              <option>2 Adults</option>
+              <option>2 Adults + 1 Child</option>
+              <option>Family Package</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="roomType">Room Type</label>
+            <select id="roomType" class="form-control" required>
+              <option value="">Choose...</option>
+              <option>Deluxe Room</option>
+              <option>Premier Corner Room</option>
+              <option>Hinoki-yu Room</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="specialRequest">Special Requests</label>
+            <textarea class="form-control" id="specialRequest" rows="3" placeholder="Any preferences or requests?"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Confirm Booking</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+  <script src="main.js"></script>
+  <script src="pictures.js"></script>
+  <script src="dining.js"></script>
+  <script src="amenities.js"></script>
+  <script src="animation.js"></script>
+  <script src="arrow.js"></script>
+</body>
+</html>

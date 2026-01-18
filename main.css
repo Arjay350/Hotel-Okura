@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+html{
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: rgb(251, 250, 246);
+  overflow-x: hidden;
+  font-family: "Nunito Sans", sans-serif;
+}
+
+@font-face {
+  font-family: 'RusticRoadway';
+  src: url('fonts/RusticRoadway.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.container-fluid {
+  padding: 2vh 5vw; 
+}
+
+.header-logo img {
+  height: clamp(30px, 6vh, 60px);
+}
+
+.header-icon {
+  height: clamp(15px, 2vh, 25px);
+  filter: brightness(0) invert(1); 
+}
+
+.btn-link-like {
+  background: rgba(255, 255, 255, 0);
+  border: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 50px;
+  margin: 0;
+  font-size: clamp(12px, 1.2vw, 18px);
+  color: rgb(255, 255, 255); 
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+}
+
+
+.btn-link-like:hover {
+  background: white;           
+  color: rgb(0, 0, 0);    
+  transition: ease 0.2s;               
+}
+
+.btn-link-like:hover .header-icon,
+.btn-link-like:active .header-icon {
+  filter: brightness(0) invert(0); 
+  transition: ease 0.2s;  
+}
+
+.btn-text {
+  display: inline;
+}
+
+@media (max-width: 768px) {
+  .btn-text {
+    display: none;
+  }
+  .btn-link-like img {
+    margin: 0;
+  }
+}
+
+.btn-link-like:focus,
+.btn-link-like:active {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Top header blur */
+header {
+  background: rgba(255, 255, 255, 0.078);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+}
+
+/* Navbar */
+.navbar-custom {
+  background: rgba(255, 255, 255, 0.078);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  border-top: 0.2px solid #ffffff59;
+  border-bottom: 0.2px solid #ffffff59;
+  padding: 0.5vh 0;
+}
+
+.navbar-custom .nav-link {
+  font-size: clamp(10px, 1vw, 14px);
+  margin: 0 clamp(4px, 1vw, 15px);
+  white-space: nowrap;
+  position: relative;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.navbar-custom .nav-link::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -0.3em;
+  transform: translateX(-50%);
+  width: 0%;
+  height: 2px;
+  background-color: #fff;
+  transition: width 0.3s ease;
+}
+
+.navbar-custom .nav-link:hover::after {
+  width: 100%;
+}
+
+header,
+.navbar-custom {
+  position: relative;
+  z-index: 10; 
+}

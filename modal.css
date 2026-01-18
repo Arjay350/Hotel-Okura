@@ -1,0 +1,80 @@
+.modal-content {
+  border: none;
+  background: #ffffff; 
+  color: #fff;
+  border-radius: 0;
+}
+
+.modal-header {
+  border-bottom: 1px solid #000000;
+  background: #000000;
+  border-radius: 0;
+}
+
+.modal-title {
+  font-size: 20px;
+  color: #fff;
+  font-family: "Merriweather", serif;
+}
+
+.modal-header .close {
+  color: #fff;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+.modal-header .close:hover {
+  opacity: 1;
+}
+
+.modal-body {
+  padding: 20px 25px;
+}
+
+/* Form controls */
+.modal-body label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.modal-body input,
+.modal-body select,
+.modal-body textarea {
+  background: #ffffff;
+  border: 1px solid #9d9c9c;
+  color: #8d8d8d;
+  padding: 10px;
+  width: 100%;
+  border-radius: 0;
+  transition: border-color 0.3s, background 0.3s;
+}
+
+.modal-body input:focus,
+.modal-body select:focus,
+.modal-body textarea:focus {
+  border-color: #ffffff; 
+  background: #ffffff;
+  outline: none;
+}
+
+/* Confirm button */
+.modal-body .btn-primary {
+  background: #000000;
+  border: none;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 0; 
+  transition: background 0.3s, transform 0.2s;
+}
+
+.modal-body .btn-primary:hover {
+  background: #ffffff;
+  color: black;
+  border-color: black;
+}
+
+.form-group{
+  color: black;
+}
